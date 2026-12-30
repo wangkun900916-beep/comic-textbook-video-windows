@@ -1,10 +1,12 @@
 # 《漫画学课本》分集视频制作
 
-**[下载 Windows 64 位安装包（v1.0.6，约 45 MiB）](https://github.com/wangkun900916-beep/comic-textbook-video-windows/releases/download/v1.0.6/ComicTextbookVideo-v1.0.6-Setup.exe)**　·　[查看发行说明](https://github.com/wangkun900916-beep/comic-textbook-video-windows/releases/tag/v1.0.6)
+**[下载 Windows 64 位安装包（v1.0.7，约 45 MiB）](https://github.com/wangkun900916-beep/comic-textbook-video-windows/releases/download/v1.0.7/ComicTextbookVideo-v1.0.7-Setup.exe)**　·　[查看发行说明](https://github.com/wangkun900916-beep/comic-textbook-video-windows/releases/tag/v1.0.7)
 
 在 Codex 里把分镜图和原稿做成《漫画学课本》系列视频。可以从新集审稿开始，也可以接手已经做了一半的单集，只处理指定的环节。
 
-安装包可直接下载，安装密码由分发者单独提供。请下载 `ComicTextbookVideo-v1.0.6-Setup.exe`。GitHub 自动提供的 Source code 压缩包只有说明文件。
+安装包可直接下载，安装密码由分发者单独提供。请下载 `ComicTextbookVideo-v1.0.7-Setup.exe`。GitHub 自动提供的 Source code 压缩包只有说明文件。
+
+v1.0.7 优化了审稿和写稿指引，沿用 v1.0.6 的安装密码。已安装旧版的用户可以直接参考文末的写稿示例。新版请另选空目录安装并保留原工程。
 
 ## 可以做什么
 
@@ -41,11 +43,17 @@ python -B 团队工具.py 自检
 在下载目录运行以下命令，将结果与本页的 SHA-256 逐位比较。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\ComicTextbookVideo-v1.0.6-Setup.exe
+Get-FileHash -Algorithm SHA256 .\ComicTextbookVideo-v1.0.7-Setup.exe
 ```
 
-`ffcd4add6e7b46a4c92b2c44e01d6455d7e13cbb2fe5f97cdec5e6be87a1aa6a`
+`81f6c838060b80d6c0bb915d63b1b14451533209f3cf0c15f1cb2bc7a1808091`
 
-## 第一次可以这样说
+## 审稿和写稿示例
+
+**只审稿**
 
 > 用《漫画学课本》技能接手这一集。先检查环境，逐张对照分镜图和原稿，复算题目，把需要我确认的地方列出来。这次只审稿，不上传、不生成。
+
+**按认可样片写稿**
+
+> 用《漫画学课本》技能，根据本集分镜和原句写导演详稿。参考我给的同册样片，看看提问时观众能看清什么、人物在哪一拍作出反应。按本集原图处理节奏，保留原句，不借用样片的情节。先给我看稿。
